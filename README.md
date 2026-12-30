@@ -1,8 +1,8 @@
 # ScriptRAG: A Graph-Based Screenwriting Assistant
 
-![Red string pinned across screenplay pages forms a film camera](https://raw.githubusercontent.com/trieloff/scriptrag/main/docs/hero.webp)
+[![97% Vibe_Coded](https://img.shields.io/badge/97%25-Vibe_Coded-ff69b4?style=for-the-badge&logo=claude&logoColor=white)](https://github.com/ai-ecoverse/vibe-coded-badge-action)
 
-[![98% Vibe_Coded](https://img.shields.io/badge/98%25-Vibe_Coded-ff69b4?style=for-the-badge&logo=claude&logoColor=white)](https://github.com/trieloff/vibe-coded-badge-action)
+![Red string pinned across screenplay pages forms a film camera](https://raw.githubusercontent.com/trieloff/scriptrag/main/docs/hero.webp)
 
 ScriptRAG is a novel screenwriting tool that combines Fountain parsing, graph databases, and local LLMs
 to create an intelligent screenplay assistant using the GraphRAG (Graph + Retrieval-Augmented
